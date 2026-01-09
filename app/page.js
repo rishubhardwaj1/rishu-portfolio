@@ -72,7 +72,6 @@ export default function Home() {
   const [active, setActive] = useState("home");
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const resumeUrl = "/assets/Rishu_Resume.pdf";
 
   /* =========================
      SCROLL HANDLER
@@ -162,7 +161,7 @@ export default function Home() {
 
 
             <a
-              href="https://www.linkedin.com/in/rishu-bhardwaj/"
+              href="https://www.linkedin.com/in/rishu-bhardwaj-0106-rb/"
               target="_blank"
               rel="noreferrer"
               className="text-slate-400 transition-transform duration-200 hover:scale-110 hover:text-blue-400"
@@ -200,7 +199,7 @@ export default function Home() {
           </div>
 
           <a
-            href="https://drive.google.com/file/d/1nbHwiTRt9ilFEfPWPv_xmZT_8Cl6uJ11/view"
+            href="https://drive.google.com/file/d/1Cm5KThGic0yU_eq554qIc7KcsvyRx4Jz/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
             className="mt-5 px-6 py-2.5 rounded-full glass-accent text-sm font-semibold
@@ -321,7 +320,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/rishu-bhardwaj/"
+              href="https://www.linkedin.com/in/rishu-bhardwaj-0106-rb/"
               target="_blank"
               rel="noreferrer"
               className="hover:text-[#0A66C2] transition-colors duration-200"
@@ -359,7 +358,7 @@ export default function Home() {
 
           {/* Resume Button */}
                     <a
-              href="https://drive.google.com/file/d/1nbHwiTRt9ilFEfPWPv_xmZT_8Cl6uJ11/view"
+              href="https://drive.google.com/file/d/1Cm5KThGic0yU_eq554qIc7KcsvyRx4Jz/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className="mt-5 px-6 py-2.5 rounded-full glass-accent text-sm font-semibold
