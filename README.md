@@ -17,7 +17,7 @@ Personal portfolio website built to showcase my skills, projects, and experience
 - Clean
 
 ## 🔹 Live Demo
-👉 http://localhost:3000/
+👉 https://rishu-portfolio-seven.vercel.app/
 
 ## 🔹 Local Setup
 ```bash
