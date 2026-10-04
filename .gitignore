@@ -18,6 +18,10 @@ yarn-error.log*
 # system
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# typescript
+*.tsbuildinfo
 
 # Claude AI
 .claude/
